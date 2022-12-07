@@ -5,6 +5,14 @@
 
 # Video Outline
 Demo Video -> [linkTBD](https://youtube.com)
+* Project Overview.
+* Setup of Router. 
+* Setup of Server and Camera.
+* Capturing Images and Downsampling process.
+* Show Router startup and Node-RED(managment) UI.
+* Show Server and Client connecting to management UI.
+* Functional Demo.
+ 
 ## Challenges
 My most difficult challenge when implementing this project were:
 * Produce an image that matches the output display's resolution by cropping/downsampling using Bi-Linear Algorithms.
